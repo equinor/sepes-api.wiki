@@ -16,7 +16,7 @@ In both the Sepes.RestApi and Sepes.RestApi.Test folder run "dotnet restore"
 In the FrontEnd folder you need to run "npm install"
 
 
-Recommended tools:
+**Recommended tools:**
 
 [Postman. ](https://www.getpostman.com/) for querying backend. Make sure to go to Settings and turn off "SSL certificate verification"
 
