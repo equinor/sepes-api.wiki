@@ -2,7 +2,7 @@
 
 To be able to run and develop for this project there are a some runtimes that need to be installed.
 
-[Dotnet Core SDK 2.2](https://dotnet.microsoft.com/download)
+[Dotnet Core SDK 3.0](https://dotnet.microsoft.com/download)
 
 [Microsoft SQL Server Developer](https://www.microsoft.com/nb-no/sql-server/sql-server-downloads)
 
