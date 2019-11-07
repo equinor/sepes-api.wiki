@@ -1,0 +1,1 @@
+![](https://github.com/equinor/sepes/blob/backend-architecture/Sepes%20architecture.png)
