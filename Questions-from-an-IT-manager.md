@@ -1,5 +1,4 @@
 **General**
-* Which business area is the solution meant for?
 * Who are the users?
 * Application description (brief)
 * Main technologies (programming languages, frameworks, run-time environments etc)
