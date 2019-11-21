@@ -25,18 +25,18 @@ This rapport have the following diagrams with as much details as possible.
 
 Just a top of my head proposal for a Table of content:
 1. Sepes overview
-   What is Sepes. Most used technologies stuff like that.
+   * What is Sepes. Most used technologies stuff like that.
 2. Description of sepes system
-   First diagram.
+   * First diagram.
 3. User-flow, authentication and authorization.
-   Second diagram.
+   * Second diagram.
 4. Dataflow.
-   Third diagram.
-   And questions under Data & Information Architecture
+   * Third diagram.
+   * And questions under Data & Information Architecture
 5. Development methodology.
-   And questions under Software Development & Software Architecture
+   * And questions under Software Development & Software Architecture
 6. Security documentation.
-   And questions under Security and information management
-   And any result for other rapport we have that around security.
+   * And questions under Security and information management
+   * And any result for other rapport we have that around security.
 
 
