@@ -14,13 +14,19 @@
 * Have you evaluated how the application should handle personal data, with GDPR regulations in mind? This includes logging of information that can identify a person, like name name, userID, email, etc.
 * Is the software subject to export control?
 * Have you made your software open source? If not, please explain why.
-* If you are considering bying (or already have bought) software tools, frameworks, libraries; Have you evaluated open source alternatives?
+	Software is fully open source. But ties into systems that are not open source.
+* If you are considering buying (or already have bought) software tools, frameworks, libraries; Have you evaluated open source alternatives?
 * If you are considering consuming services based on proprietary software; Have you evaluated alternative services based on open source software?
 * Does the team follow a documented Software Development Lifecycle Process? Describe very briefly.
+	We use a 2 week sprint cycle with our development following a trunk based principle with rapid commits to master. Releases are branched off separately and stabilized.
 * Do you do auditable code reviews for at least the major/central parts of the code?
+	All code is audited when a pull request has been generated. With two approvals required to pass into master.
 * Do you deliver your software in iterations, with short feedback loops?
+	Yes, we use two week development sprints.
 * Do you have a process for continuous improvement (e.g. by regular retrospectives)?
+	Partially, we do revisit and rework code frequently to improve it but this would be expected from a software this early in development.
 * Do the software developers have direct contact with the users of the software?
+	Currently, yes.
 * Do you have an automated CI/CD pipeline?
 * Please describe (using keywords) how the software is being tested?
 * Do you have automated tests, run as part of your CI/CD pipeline?
