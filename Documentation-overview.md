@@ -15,7 +15,7 @@ Documentation around installing and running sepes.
 Runbook and troubleshooting guide.
 
 ## Business risk report
-A rapport that will help someone integrate sepes onto a larger organisation by answering and documenting risk areas.
+A report that will help someone integrate sepes onto a larger organisation by answering and documenting risk areas.
 Based first on the questions in [Questions from an IT manager](https://github.com/equinor/sepes/wiki/Questions-from-an-IT-manager)
 
 This rapport have the following diagrams with as much details as possible.
